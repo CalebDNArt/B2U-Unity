@@ -4253,7 +4253,7 @@
     "m_Title": "Optics",
     "m_Position": {
         "x": 58.0,
-        "y": 692.0000610351563
+        "y": 692.0
     }
 }
 
@@ -5277,8 +5277,8 @@
     "m_ObjectId": "2cf6a227c90f4ab1bd991721a1ca62ea",
     "m_Title": "Sample LUTs",
     "m_Position": {
-        "x": -2510.000244140625,
-        "y": 333.00006103515627
+        "x": -2510.0,
+        "y": 333.0
     }
 }
 
@@ -10090,8 +10090,8 @@
     "m_ObjectId": "76a7dcb18a3f44c3b2d54c6980836f67",
     "m_Title": "Unpack Grain & Scale",
     "m_Position": {
-        "x": 373.0001220703125,
-        "y": -197.99996948242188
+        "x": 373.0,
+        "y": -198.0
     }
 }
 
@@ -11938,8 +11938,8 @@
     "m_ObjectId": "97b2316c8f7b43eaa6c160dcd878dbdc",
     "m_Title": "Emission",
     "m_Position": {
-        "x": -1421.0001220703125,
-        "y": 814.0001220703125
+        "x": -1421.0,
+        "y": 814.0
     }
 }
 
@@ -12149,8 +12149,8 @@
     "m_ObjectId": "9e3ec5f3d5f24a02bc8187c7f13a86af",
     "m_Title": "Surface Cracks",
     "m_Position": {
-        "x": -748.0000610351563,
-        "y": 300.00006103515627
+        "x": -748.0,
+        "y": 300.0
     }
 }
 
@@ -16129,7 +16129,7 @@
     "m_Group": {
         "m_Id": ""
     },
-    "m_Name": "B2U_Evalutate_Light_Model",
+    "m_Name": "B2U_Evaluate_Light_Model",
     "m_DrawState": {
         "m_Expanded": false,
         "m_Position": {

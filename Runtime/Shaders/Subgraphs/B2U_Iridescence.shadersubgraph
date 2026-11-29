@@ -1429,7 +1429,7 @@
     "m_customAttributes": [],
     "m_Value": {
         "m_filter": 0,
-        "m_wrap": 0,
+        "m_wrap": 1,
         "m_anisotropic": 0
     }
 }

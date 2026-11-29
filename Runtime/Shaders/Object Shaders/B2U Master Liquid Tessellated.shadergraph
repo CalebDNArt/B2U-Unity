@@ -9518,8 +9518,8 @@
     "m_ObjectId": "097564e6e6dd497cb667071d5b109e34",
     "m_Title": "Iridescence",
     "m_Position": {
-        "x": 613.9999389648438,
-        "y": -484.0001220703125
+        "x": 614.0,
+        "y": -484.0
     }
 }
 
@@ -9991,8 +9991,8 @@
     "m_ObjectId": "0b2cd48567cc476a8e6f86349ceaa51b",
     "m_Title": "Get Material Properties & Colors",
     "m_Position": {
-        "x": -5823.00048828125,
-        "y": -483.0001525878906
+        "x": -5823.0,
+        "y": -483.0
     }
 }
 
@@ -13722,8 +13722,8 @@
     "m_ObjectId": "238163e3c4fc48228b615239fcc8c46b",
     "m_Title": "Tessellator",
     "m_Position": {
-        "x": 1619.0003662109375,
-        "y": -1299.000244140625
+        "x": 1619.0,
+        "y": -1299.0
     }
 }
 
@@ -26534,7 +26534,7 @@
     "m_CustomBinding": "",
     "m_BareResource": false,
     "m_Texture": {
-        "m_SerializedTexture": "{\"texture\":{\"fileID\":11700000,\"guid\":\"997c098a78bd10a4ebf392efa07dcda5\",\"type\":3}}",
+        "m_SerializedTexture": "",
         "m_Guid": ""
     }
 }
@@ -31506,8 +31506,8 @@
     "m_PerRendererData": false,
     "m_customAttributes": [],
     "m_Value": {
-        "m_filter": 0,
-        "m_wrap": 0,
+        "m_filter": 1,
+        "m_wrap": 1,
         "m_anisotropic": 0
     }
 }
@@ -32571,7 +32571,7 @@
     "m_Group": {
         "m_Id": ""
     },
-    "m_Name": "B2U_Evalutate_Light_Model",
+    "m_Name": "B2U_Evaluate_Light_Model",
     "m_DrawState": {
         "m_Expanded": false,
         "m_Position": {
@@ -36155,7 +36155,7 @@
     "m_CustomBinding": "",
     "m_BareResource": false,
     "m_Texture": {
-        "m_SerializedTexture": "{\"texture\":{\"fileID\":11700000,\"guid\":\"997c098a78bd10a4ebf392efa07dcda5\",\"type\":3}}",
+        "m_SerializedTexture": "",
         "m_Guid": ""
     }
 }
@@ -40490,7 +40490,7 @@
     "m_PerRendererData": false,
     "m_customAttributes": [],
     "m_Value": {
-        "m_SerializedTexture": "{\"texture\":{\"fileID\":11700000,\"guid\":\"997c098a78bd10a4ebf392efa07dcda5\",\"type\":3}}",
+        "m_SerializedTexture": "",
         "m_Guid": ""
     },
     "isHDR": false,
@@ -46267,7 +46267,7 @@
     "m_Title": "Optics",
     "m_Position": {
         "x": -273.0,
-        "y": -1444.000244140625
+        "y": -1444.0
     }
 }
 
@@ -47153,8 +47153,8 @@
     "m_ObjectId": "fa1351777f0240388352125cca2cec5a",
     "m_Title": "Solve Surface Mask (Only runs if the tessellator is told to resample the surface in the fragment) ",
     "m_Position": {
-        "x": -4972.00048828125,
-        "y": -745.0001220703125
+        "x": -4972.0,
+        "y": -745.0
     }
 }
 

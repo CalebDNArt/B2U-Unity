@@ -16,11 +16,11 @@ Shader "Hidden/B2U/ObjectID"
             #pragma target 4.5
             #pragma vertex vert
             #pragma fragment frag
-            
+
             // Required for SRP Batcher and DOTS Instancing compatibility
             #pragma multi_compile_instancing
             #pragma multi_compile _ DOTS_INSTANCING_ON
-            
+
             #include "Packages/com.unity.render-pipelines.universal/ShaderLibrary/Core.hlsl"
 
             struct Attributes
@@ -32,7 +32,7 @@ Shader "Hidden/B2U/ObjectID"
             struct Varyings
             {
                 float4 positionCS : SV_POSITION;
-                float3 objectIDColor : TEXCOORD0;
+                nointerpolation float3 objectIDColor : TEXCOORD0;
                 UNITY_VERTEX_INPUT_INSTANCE_ID
                 UNITY_VERTEX_OUTPUT_STEREO
             };
@@ -41,19 +41,28 @@ Shader "Hidden/B2U/ObjectID"
             CBUFFER_START(UnityPerMaterial)
             CBUFFER_END
 
-            // A mathematically stable PRNG Hash
-            float3 Hash33(float3 p)
+            uint PCGHash(uint x)
             {
-                p = float3(dot(p, float3(127.1, 311.7, 74.7)),
-                           dot(p, float3(269.5, 183.3, 246.1)),
-                           dot(p, float3(113.5, 271.9, 124.6)));
-                return frac(sin(p) * 43758.5453123);
+                x = x * 747796405u + 2891336453u;
+                x = ((x >> ((x >> 28u) + 4u)) ^ x) * 277803737u;
+                return (x >> 22u) ^ x;
+            }
+
+            uint HashFloat4(uint seed, float4 v)
+            {
+                // Adding 0.0 normalizes -0.0 to +0.0 before bit-casting
+                uint4 bits = asuint(v + 0.0);
+                seed = PCGHash(seed ^ bits.x);
+                seed = PCGHash(seed ^ bits.y);
+                seed = PCGHash(seed ^ bits.z);
+                seed = PCGHash(seed ^ bits.w);
+                return seed;
             }
 
             Varyings vert(Attributes input)
             {
                 Varyings output = (Varyings)0;
-                
+
                 // Strict DOTS Instancing Boilerplate
                 UNITY_SETUP_INSTANCE_ID(input);
                 UNITY_TRANSFER_INSTANCE_ID(input, output);
@@ -61,9 +70,24 @@ Shader "Hidden/B2U/ObjectID"
 
                 output.positionCS = TransformObjectToHClip(input.positionOS.xyz);
 
-                // TransformObjectToWorld implicitly uses UNITY_MATRIX_M, which now successfully finds the instance ID
-                float3 pivot = TransformObjectToWorld(float3(0, 0, 0));
-                output.objectIDColor = Hash33(pivot);
+                // Hash full 3x4 affine object-to-world matrix (rotation, scale, and pivot)
+                float4x4 m = UNITY_MATRIX_M;
+                uint h = 0u;
+                h = HashFloat4(h, m[0]);
+                h = HashFloat4(h, m[1]);
+                h = HashFloat4(h, m[2]);
+
+                // Mix in per-renderer RSUV and rendering layer mask when not using DOTS
+                #ifndef DOTS_INSTANCING_ON
+                h = PCGHash(h ^ unity_RendererUserValue);
+                h = PCGHash(h ^ asuint(unity_RenderingLayer.x));
+                #endif
+
+                uint r = PCGHash(h);
+                uint g = PCGHash(r);
+                uint b = PCGHash(g);
+
+                output.objectIDColor = float3(r & 0xFFFFu, g & 0xFFFFu, b & 0xFFFFu) / 65535.0;
 
                 return output;
             }

@@ -21,7 +21,6 @@ Shader "Hidden/B2U/VolumetricBackface"
             #pragma multi_compile _ DOTS_INSTANCING_ON
 
             #include "Packages/com.unity.render-pipelines.universal/ShaderLibrary/Core.hlsl"
-            #include "Packages/com.unity.render-pipelines.universal/ShaderLibrary/DeclareDepthTexture.hlsl"
 
             struct Attributes
             {
@@ -39,6 +38,9 @@ Shader "Hidden/B2U/VolumetricBackface"
                 UNITY_VERTEX_INPUT_INSTANCE_ID
                 UNITY_VERTEX_OUTPUT_STEREO
             };
+
+            CBUFFER_START(UnityPerMaterial)
+            CBUFFER_END
 
             Varyings vert(Attributes input)
             {

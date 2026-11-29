@@ -18,9 +18,6 @@
     ],
     "m_Keywords": [
         {
-            "m_Id": "92ef9740bf024299b7acc8e8da0cd03c"
-        },
-        {
             "m_Id": "24219c3691144ee59f0baea4ec28ebb2"
         }
     ],
@@ -646,9 +643,6 @@
         },
         {
             "m_Id": "34d29142fc5d446fb74d1e8d9101227e"
-        },
-        {
-            "m_Id": "92ef9740bf024299b7acc8e8da0cd03c"
         },
         {
             "m_Id": "bb99b376efb8444381f0c2ad281c0372"
@@ -1913,35 +1907,6 @@
         "m_SerializedTexture": "",
         "m_Guid": ""
     }
-}
-
-{
-    "m_SGVersion": 2,
-    "m_Type": "UnityEditor.ShaderGraph.ShaderKeyword",
-    "m_ObjectId": "92ef9740bf024299b7acc8e8da0cd03c",
-    "m_Guid": {
-        "m_GuidSerialized": "2acb0e8a-17f8-499a-a87e-a94718150854"
-    },
-    "promotedFromAssetID": "",
-    "promotedFromCategoryName": "",
-    "promotedOrdering": -1,
-    "m_Name": "Cell Anim",
-    "m_DefaultRefNameVersion": 1,
-    "m_RefNameGeneratedByDisplayName": "Cell Anim",
-    "m_DefaultReferenceName": "_CELL_ANIM",
-    "m_OverrideReferenceName": "_B2U_CELL_ANIM",
-    "m_GeneratePropertyBlock": false,
-    "m_UseCustomSlotLabel": false,
-    "m_CustomSlotLabel": "",
-    "m_DismissedVersion": 0,
-    "m_KeywordType": 0,
-    "m_KeywordDefinition": 0,
-    "m_KeywordScope": 1,
-    "m_KeywordStages": 63,
-    "m_Entries": [],
-    "m_Value": 0,
-    "m_IsEditable": true,
-    "m_IsShaderBuildSettingsCompatible": true
 }
 
 {

@@ -282,6 +282,9 @@
         },
         {
             "m_Id": "6eba7e56ffad423595d697f158354246"
+        },
+        {
+            "m_Id": "41e03307866a444f866382df0317c933"
         }
     ],
     "m_GroupDatas": [
@@ -684,6 +687,20 @@
                     "m_Id": "fd5ba41ad4564abfa89ebedfdb6d42f9"
                 },
                 "m_SlotId": 3
+            }
+        },
+        {
+            "m_OutputSlot": {
+                "m_Node": {
+                    "m_Id": "41e03307866a444f866382df0317c933"
+                },
+                "m_SlotId": 0
+            },
+            "m_InputSlot": {
+                "m_Node": {
+                    "m_Id": "bd85b78fb0bd49cfa12f5ff53bddfc55"
+                },
+                "m_SlotId": 8
             }
         },
         {
@@ -1644,8 +1661,8 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": 1728.9998779296875,
-            "y": -54.000003814697269,
+            "x": 1662.9998779296875,
+            "y": -68.99996185302735,
             "width": 56.0001220703125,
             "height": 24.000030517578126
         }
@@ -2282,8 +2299,8 @@
     "m_ObjectId": "114c0213e05f45f8ab5e04f3c59b8c88",
     "m_Title": "Apply 3D Flow Vector to World-Space Position",
     "m_Position": {
-        "x": -1651.9998779296875,
-        "y": -481.99993896484377
+        "x": -1652.0001220703125,
+        "y": -482.0000305175781
     }
 }
 
@@ -3959,6 +3976,42 @@
 }
 
 {
+    "m_SGVersion": 0,
+    "m_Type": "UnityEditor.ShaderGraph.PropertyNode",
+    "m_ObjectId": "41e03307866a444f866382df0317c933",
+    "m_Group": {
+        "m_Id": ""
+    },
+    "m_Name": "Property",
+    "m_DrawState": {
+        "m_Expanded": true,
+        "m_Position": {
+            "serializedVersion": "2",
+            "x": 438.50006103515627,
+            "y": -421.00006103515627,
+            "width": 144.5,
+            "height": 34.000030517578128
+        }
+    },
+    "m_Slots": [
+        {
+            "m_Id": "b6fdee8f8b104ad8b783af1e3b162481"
+        }
+    ],
+    "synonyms": [],
+    "m_Precision": 0,
+    "m_PreviewExpanded": true,
+    "m_DismissedVersion": 0,
+    "m_PreviewMode": 0,
+    "m_CustomColors": {
+        "m_SerializableColors": []
+    },
+    "m_Property": {
+        "m_Id": "17f57a18db4143f7b888d4e498518b38"
+    }
+}
+
+{
     "m_SGVersion": 1,
     "m_Type": "UnityEditor.ShaderGraph.Internal.Vector3ShaderProperty",
     "m_ObjectId": "424033ee74164e669c23337d3df207aa",
@@ -4808,10 +4861,10 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": 1850.9998779296875,
-            "y": -372.0000305175781,
-            "width": 189.9998779296875,
-            "height": 149.0
+            "x": 1784.9998779296875,
+            "y": -386.9999694824219,
+            "width": 190.0001220703125,
+            "height": 148.99998474121095
         }
     },
     "m_Slots": [
@@ -5398,8 +5451,8 @@
     "m_ObjectId": "64d8f293901041a79a364e548050edb2",
     "m_Title": "Phase Offset",
     "m_Position": {
-        "x": -729.9999389648438,
-        "y": -963.9998779296875
+        "x": -730.0,
+        "y": -964.0
     }
 }
 
@@ -6228,10 +6281,10 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": 1728.9998779296875,
-            "y": -29.99997329711914,
+            "x": 1662.9998779296875,
+            "y": -44.99993133544922,
             "width": 56.0001220703125,
-            "height": 23.999971389770509
+            "height": 23.99991226196289
         }
     },
     "m_Slots": [
@@ -6445,8 +6498,8 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": 1728.9998779296875,
-            "y": -6.000001430511475,
+            "x": 1662.9998779296875,
+            "y": -21.000019073486329,
             "width": 56.0001220703125,
             "height": 24.000030517578126
         }
@@ -6661,7 +6714,7 @@
     "m_ObjectId": "88808bdd436f4f48be5d75c1eda900e6",
     "m_Title": "Add Domain Distortion & Phase Offset",
     "m_Position": {
-        "x": -580.0000610351563,
+        "x": -580.0,
         "y": -482.0000305175781
     }
 }
@@ -6715,8 +6768,8 @@
     "m_ObjectId": "89b3dc34777148ebb243f03ddc29ee71",
     "m_Title": "Pass Values and Posterize if using Toon Shading",
     "m_Position": {
-        "x": 1103.0,
-        "y": -550.0000610351563
+        "x": 1037.0,
+        "y": -565.0000610351563
     }
 }
 
@@ -7098,9 +7151,9 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": 1606.9998779296875,
-            "y": -372.0000305175781,
-            "width": 180.0,
+            "x": 1540.9998779296875,
+            "y": -386.9999694824219,
+            "width": 179.5,
             "height": 261.9999694824219
         }
     },
@@ -7967,8 +8020,8 @@
     "m_ObjectId": "affb7b89abcf48de99059247c04e9da8",
     "m_Title": "Texture3D Noise",
     "m_Position": {
-        "x": 197.0,
-        "y": -449.99993896484377
+        "x": 196.99990844726563,
+        "y": -450.0000305175781
     }
 }
 
@@ -8029,9 +8082,9 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": 1176.9998779296875,
-            "y": -406.0000305175781,
-            "width": 157.0,
+            "x": 1111.0001220703125,
+            "y": -420.9999694824219,
+            "width": 156.5,
             "height": 34.0
         }
     },
@@ -8123,6 +8176,22 @@
 
 {
     "m_SGVersion": 0,
+    "m_Type": "UnityEditor.ShaderGraph.BooleanMaterialSlot",
+    "m_ObjectId": "b6fdee8f8b104ad8b783af1e3b162481",
+    "m_Id": 0,
+    "m_DisplayName": "Invert Height",
+    "m_SlotType": 1,
+    "m_Hidden": false,
+    "m_HideConnector": false,
+    "m_ShaderOutputName": "Out",
+    "m_StageCapability": 3,
+    "m_CustomBinding": "",
+    "m_Value": false,
+    "m_DefaultValue": false
+}
+
+{
+    "m_SGVersion": 0,
     "m_Type": "UnityEditor.ShaderGraph.StickyNoteData",
     "m_ObjectId": "b73782fcf4c24d1ea9c9c28dc1bc3cf3",
     "m_Title": "Texture3D Noise",
@@ -8195,7 +8264,7 @@
     "m_PerRendererData": false,
     "m_customAttributes": [],
     "m_Value": {
-        "m_SerializedTexture": "{\"texture\":{\"fileID\":11700000,\"guid\":\"997c098a78bd10a4ebf392efa07dcda5\",\"type\":3}}",
+        "m_SerializedTexture": "",
         "m_Guid": ""
     },
     "isHDR": false,
@@ -8709,9 +8778,9 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": 1126.0,
-            "y": -51.99997329711914,
-            "width": 55.9998779296875,
+            "x": 1059.9998779296875,
+            "y": -67.0,
+            "width": 56.0001220703125,
             "height": 24.000030517578126
         }
     },
@@ -9424,10 +9493,10 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": 1127.9998779296875,
-            "y": -374.0000305175781,
-            "width": 206.0,
-            "height": 117.99996948242188
+            "x": 1062.0,
+            "y": -388.9999694824219,
+            "width": 205.9998779296875,
+            "height": 117.99993896484375
         }
     },
     "m_Slots": [
@@ -9893,8 +9962,8 @@
     "m_ObjectId": "e7063d79de2e4d2ca887d123666adfa6",
     "m_Title": "Add Bubble Advection",
     "m_Position": {
-        "x": -580.9999389648438,
-        "y": -127.00004577636719
+        "x": -581.0000610351563,
+        "y": -127.00006103515625
     }
 }
 
@@ -9910,10 +9979,10 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": 1434.9998779296875,
-            "y": -491.0000305175781,
-            "width": 148.0,
-            "height": 171.00003051757813
+            "x": 1369.0,
+            "y": -505.9999694824219,
+            "width": 148.0001220703125,
+            "height": 170.00003051757813
         }
     },
     "m_Slots": [
@@ -10585,8 +10654,8 @@
     "m_ObjectId": "fb3a908fdc5c401798372f2144be497c",
     "m_Title": "Procedural Noise",
     "m_Position": {
-        "x": -169.99996948242188,
-        "y": -1157.9998779296875
+        "x": -170.0,
+        "y": -1158.0001220703125
     }
 }
 

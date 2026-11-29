@@ -967,7 +967,7 @@ void B2USolveSurfaceTessellated(UnityTexture2D Color_Emission_LUT, UnityTexture2
             #if defined(_B2U_USE_PROCEDURAL_NOISE_LIQUID)
                 B2USimplex3DDirectionalInternal(Pos_WS, (float)Distortion_Scale, (float)Distortion_Strength, domainDistortion);
             #else
-                domainDistortion = SAMPLE_TEXTURE3D_LOD(Noise_3D, LinearRepeat, Pos_WS * (float)Distortion_Scale, 0).rgb * (float)Distortion_Strength;
+                domainDistortion = ((SAMPLE_TEXTURE3D_LOD(Noise_3D, LinearRepeat, Pos_WS * (float)Distortion_Scale, 0).rgb * 2.0) - 1.0) * (float)Distortion_Strength;
             #endif
         }
 
@@ -986,7 +986,7 @@ void B2USolveSurfaceTessellated(UnityTexture2D Color_Emission_LUT, UnityTexture2
             float bubbleSample1 = SAMPLE_TEXTURE3D_LOD(Noise_3D, LinearRepeat, Pos_WS * 0.32785, 0).r;
             float bubbleSample2 = SAMPLE_TEXTURE3D_LOD(Noise_3D, LinearRepeat, Pos_WS * 0.13427, 0).g;
             float bubbleMult = (float)Global_Bubble_Multiplier * (float)Bubble_Speed;
-            float3 advectionOffset = (float3)Normal_WS * ((bubbleSample1 * bubbleSample2 * bubbleMult) + (bubbleMult * 10));
+            float3 advectionOffset = (float3)Normal_WS * ((bubbleSample1 * bubbleSample2 * bubbleMult) * 10);
         #else
             float3 advectionOffset = float3(0.0, 0.0, 0.0);
         #endif

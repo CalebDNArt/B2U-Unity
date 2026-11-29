@@ -189,12 +189,6 @@
         },
         {
             "m_Id": "3707a40684b84fcd8d499638f9697114"
-        },
-        {
-            "m_Id": "73fe2c5bd1b74295801978ba431af0a2"
-        },
-        {
-            "m_Id": "e237b3fe037c4eb1a3efc9d4a832a268"
         }
     ],
     "m_GroupDatas": [
@@ -2625,7 +2619,7 @@
     "m_Title": "Distortion",
     "m_Position": {
         "x": -3113.0,
-        "y": 525.0
+        "y": 524.9999389648438
     }
 }
 
@@ -3261,42 +3255,6 @@
         "m_SerializableColors": []
     },
     "m_ScreenSpaceType": 0
-}
-
-{
-    "m_SGVersion": 0,
-    "m_Type": "UnityEditor.ShaderGraph.PropertyNode",
-    "m_ObjectId": "73fe2c5bd1b74295801978ba431af0a2",
-    "m_Group": {
-        "m_Id": ""
-    },
-    "m_Name": "Property",
-    "m_DrawState": {
-        "m_Expanded": true,
-        "m_Position": {
-            "serializedVersion": "2",
-            "x": -297.4283752441406,
-            "y": 300.083984375,
-            "width": 0.0,
-            "height": 0.0
-        }
-    },
-    "m_Slots": [
-        {
-            "m_Id": "d12e77f0994d49c8992506a5145b12a8"
-        }
-    ],
-    "synonyms": [],
-    "m_Precision": 0,
-    "m_PreviewExpanded": true,
-    "m_DismissedVersion": 0,
-    "m_PreviewMode": 0,
-    "m_CustomColors": {
-        "m_SerializableColors": []
-    },
-    "m_Property": {
-        "m_Id": "bc6025702ec740a29f6d60671fd28fff"
-    }
 }
 
 {
@@ -4677,33 +4635,6 @@
 
 {
     "m_SGVersion": 0,
-    "m_Type": "UnityEditor.ShaderGraph.Vector4MaterialSlot",
-    "m_ObjectId": "ae397d630d30468e91fcb24bc7926bef",
-    "m_Id": 0,
-    "m_DisplayName": "Depth and isTransmissive",
-    "m_SlotType": 1,
-    "m_Hidden": false,
-    "m_HideConnector": false,
-    "m_ShaderOutputName": "Out",
-    "m_StageCapability": 3,
-    "m_CustomBinding": "",
-    "m_Value": {
-        "x": 0.0,
-        "y": 0.0,
-        "z": 0.0,
-        "w": 0.0
-    },
-    "m_DefaultValue": {
-        "x": 0.0,
-        "y": 0.0,
-        "z": 0.0,
-        "w": 0.0
-    },
-    "m_Labels": []
-}
-
-{
-    "m_SGVersion": 0,
     "m_Type": "UnityEditor.ShaderGraph.Vector3MaterialSlot",
     "m_ObjectId": "b00b332ad9b84a94b9f5a0ad3d7cc1ac",
     "m_Id": 2,
@@ -5576,7 +5507,7 @@
     "m_FunctionName": "Unpack_Data",
     "m_FunctionSource": "",
     "m_FunctionSourceUsePragmas": true,
-    "m_FunctionBody": "Transmission = Optical_Properties.r;\nAbsorption = Optical_Properties.r;\nIOR = Optical_Properties.b;\nViscosity = Optical_Properties.a;\nSurface_Color = Surface_And_Scale.rgb;\nNoise_Scale = Surface_And_Scale.a;\nDepth_Color = Depth_And_isTransmissive.rgb;\nisTransmissive = Depth_And_isTransmissive.a == 1;"
+    "m_FunctionBody": "Transmission = Optical_Properties.r;\nAbsorption = Optical_Properties.g;\nIOR = Optical_Properties.b;\nViscosity = Optical_Properties.a;\nSurface_Color = Surface_And_Scale.rgb;\nNoise_Scale = Surface_And_Scale.a;\nDepth_Color = Depth_And_isTransmissive.rgb;\nisTransmissive = Depth_And_isTransmissive.a == 1;"
 }
 
 {
@@ -5996,33 +5927,6 @@
 
 {
     "m_SGVersion": 0,
-    "m_Type": "UnityEditor.ShaderGraph.Vector4MaterialSlot",
-    "m_ObjectId": "d12e77f0994d49c8992506a5145b12a8",
-    "m_Id": 0,
-    "m_DisplayName": "Surface and Scale",
-    "m_SlotType": 1,
-    "m_Hidden": false,
-    "m_HideConnector": false,
-    "m_ShaderOutputName": "Out",
-    "m_StageCapability": 3,
-    "m_CustomBinding": "",
-    "m_Value": {
-        "x": 0.0,
-        "y": 0.0,
-        "z": 0.0,
-        "w": 0.0
-    },
-    "m_DefaultValue": {
-        "x": 0.0,
-        "y": 0.0,
-        "z": 0.0,
-        "w": 0.0
-    },
-    "m_Labels": []
-}
-
-{
-    "m_SGVersion": 0,
     "m_Type": "UnityEditor.ShaderGraph.DynamicVectorMaterialSlot",
     "m_ObjectId": "d251691587e344a5861626efb1431ea6",
     "m_Id": 0,
@@ -6328,42 +6232,6 @@
         "z": 0.0
     },
     "m_Labels": []
-}
-
-{
-    "m_SGVersion": 0,
-    "m_Type": "UnityEditor.ShaderGraph.PropertyNode",
-    "m_ObjectId": "e237b3fe037c4eb1a3efc9d4a832a268",
-    "m_Group": {
-        "m_Id": ""
-    },
-    "m_Name": "Property",
-    "m_DrawState": {
-        "m_Expanded": true,
-        "m_Position": {
-            "serializedVersion": "2",
-            "x": -371.78546142578127,
-            "y": 377.0966796875,
-            "width": 0.0,
-            "height": 0.0
-        }
-    },
-    "m_Slots": [
-        {
-            "m_Id": "ae397d630d30468e91fcb24bc7926bef"
-        }
-    ],
-    "synonyms": [],
-    "m_Precision": 0,
-    "m_PreviewExpanded": true,
-    "m_DismissedVersion": 0,
-    "m_PreviewMode": 0,
-    "m_CustomColors": {
-        "m_SerializableColors": []
-    },
-    "m_Property": {
-        "m_Id": "e86c6511b33440288cb740ddd49a3dc9"
-    }
 }
 
 {
@@ -6709,8 +6577,8 @@
     "m_ObjectId": "f627045713844f5e83030ef00de3e22f",
     "m_Title": "Sample LUTs and Solve Optics",
     "m_Position": {
-        "x": -1831.0001220703125,
-        "y": 82.00000762939453
+        "x": -1831.0,
+        "y": 81.99999237060547
     }
 }
 
