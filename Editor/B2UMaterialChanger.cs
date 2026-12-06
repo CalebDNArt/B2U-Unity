@@ -96,7 +96,7 @@ namespace B2U
             public string popupLabel;
         }
 
-        [MenuItem("B2U/Material Changer")]
+        [MenuItem("Tools/B2U/Material Changer")]
         public static void ShowWindow()
         {
             B2UMaterialChanger window = GetWindow<B2UMaterialChanger>("B2U Material Changer");

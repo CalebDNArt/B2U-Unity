@@ -80,7 +80,7 @@ namespace B2U
             }
         }
 
-        [MenuItem("B2U/Palette Tweaker")]
+        [MenuItem("Tools/B2U/Palette Tweaker")]
         public static void ShowWindow()
         {
             B2UPaletteTweaker window = GetWindow<B2UPaletteTweaker>("B2U Palette Tweaker");

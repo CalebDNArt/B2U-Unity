@@ -751,7 +751,7 @@ namespace B2U
         private bool m_BuildConfirmed = false;
         private bool m_ShowPerShaderBreakdown = true;
 
-        [MenuItem("B2U/Shader Variant Build Checklist...")]
+        [MenuItem("Tools/B2U/Shader Variant Build Checklist...")]
         public static void OpenFromMenu()
         {
             B2UShaderVariantChecklistWindow window = GetWindow<B2UShaderVariantChecklistWindow>(true, "B2U Shader Variant Build Checklist", true);

@@ -4,7 +4,7 @@
 **Source & Bug Reports:** [GitHub Repository](https://github.com/CalebDNArt/B2U-Unity) · [Report a Bug for Unity](https://github.com/CalebDNArt/B2U-Unity/issues) · [Report a Bug for Blender](https://github.com/CalebDNArt/B2U-Blender/issues)
 
 > [!WARNING]
-> **BETA STATE:** This package is currently in a beta state. There will be issues and bugs. Please report any bugs or feedback on [GitHub for Unity](https://github.com/CalebDNArt/B2U-Unity/issues) or [Github for Blender](https://github.com/CalebDNArt/B2U-Blender/issues)
+> This is the initial release of the package. Please report any bugs or feedback on [GitHub for Unity](https://github.com/CalebDNArt/B2U-Unity/issues) or [Github for Blender](https://github.com/CalebDNArt/B2U-Blender/issues)
 
 > [!NOTE]
 > **AI USE DISCLAIMER:** AI was used in the development of code for this package. As a solo developer, I would not have been able to build this package in less than a year without it. I wrote the majority of the code myself, with AI used for bug fixing and code review. **NO AI HAS BEEN USED FOR ANY IMAGE ASSETS.** All default images were created by hand in Blender or Photoshop. If you do not feel comfortable using the package due to AI usage, I absolutely respect your right to decline—please feel free to reference the source code if you would like to develop your own version. Thank you!

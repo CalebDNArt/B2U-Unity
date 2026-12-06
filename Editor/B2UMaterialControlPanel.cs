@@ -60,7 +60,7 @@ namespace B2U
             "Opens the B2U Palette Tweaker window to edit individual material properties and colors."
         );
 
-        [MenuItem("B2U/Control Panel")]
+        [MenuItem("Tools/B2U/Control Panel")]
         public static void ShowWindow()
         {
             B2UMaterialControlPanel window = GetWindow<B2UMaterialControlPanel>("B2U Control Panel");

@@ -486,7 +486,7 @@ MonoBehaviour:
       m_Bits: 0
     oValue: {fileID: 0}
   - keyName: EdgeDetectionSize
-    fValue: 2
+    fValue: 4
     iValue: 0
     bValue: 0
     cValue: {r: 0, g: 0, b: 0, a: 0}
@@ -556,7 +556,7 @@ MonoBehaviour:
       m_Bits: 0
     oValue: {fileID: 0}
   - keyName: LightControlFloat
-    fValue: 2
+    fValue: 5
     iValue: 0
     bValue: 0
     cValue: {r: 0, g: 0, b: 0, a: 0}

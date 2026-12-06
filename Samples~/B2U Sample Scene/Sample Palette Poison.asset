@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Sample Palette Poison
   m_EditorClassIdentifier: dnart.b2umaterialmaster::B2U.B2UPaletteData
   paletteName: Sample_Scene_Poison
-  palettePath: C:/Users/Caleb/Desktop/B2U Palettes/Sample_Scene_Poison.json
+  palettePath: 
   folderPath: Packages\ca.dnart.b2umaterialmaster\Samples\B2U Sample Scene
   serializedMaterials:
   - isBiomeResponsive: 0
