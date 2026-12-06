@@ -27,7 +27,7 @@ If you would like to support development, please consider becoming a GitHub Spon
 
 ## **Installation**
 
-> B2U is planned to be submitted to the **Unity Asset Store** in the future. Initially, releases are distributed via **GitHub** and **Gumroad**. For the complete walkthrough, see the [Unity Setup Guide](https://dnart.ca/b2u/learn/unity/setup/).
+> B2U is planned to be submitted to the **Unity Asset Store** in the future. Initially, releases are distributed via **GitHub**. For the complete walkthrough, see the [Unity Setup Guide](https://dnart.ca/b2u/learn/unity/setup/).
 
 1. Open **Window -> Package Manager** in Unity.
 2. Click **`+`** in the top-left corner and choose one of the following:
